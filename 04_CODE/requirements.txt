@@ -1,0 +1,12 @@
+# Phase 2.1 environment (exact versions to be pinned from the Colab run at implementation).
+# Core:
+numpy
+pandas
+scikit-learn
+scipy          # REQUIRED by the frozen feature extractor: butter/filtfilt, find_peaks, periodogram
+matplotlib
+# Notes:
+# - scipy is NOT installable in the offline audit sandbox (pip egress blocked); the exact extractor is
+#   validated via 04_CODE/FEATURE_QC.ipynb in Google Colab (Gate 7 verification-pending).
+# - Record exact versions (python, numpy, pandas, scikit-learn, scipy) and random_state=42 at run time
+#   per EXPERIMENT_PROTOCOL.md §7.

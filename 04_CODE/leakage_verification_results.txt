@@ -1,0 +1,10 @@
+{
+  "L01_loso_disjoint": true,
+  "L02_no_window_overlap": true,
+  "L03_single_label_purity": true,
+  "L07_window_len_constant": true,
+  "L09_no_label_derived_features": true,
+  "L04_L05_scaler_imputer_fold_local": "PENDING (sklearn not installed; runs at implementation)",
+  "sklearn_available": false
+}
+ALL DATA-INDEPENDENT L-CHECKS PASS: False

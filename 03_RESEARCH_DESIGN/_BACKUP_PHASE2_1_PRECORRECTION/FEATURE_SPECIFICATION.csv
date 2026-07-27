@@ -1,0 +1,15 @@
+feature_id,source_signal,domain,feature_name,definition,unit,fixed_parameters,quality_check,artifact_rule,missing_value_policy
+F01,chest ECG,HRV-time,mean_HR,60000/mean(RR intervals) from detected R-peaks,bpm,"R-peak: derivative-square-integrate (Pan-Tompkins-lite), min RR 0.4 s; ECG band-pass 5-15 Hz, 3rd-order Butterworth (fixed constants)",require >=20 R-peaks in the 60 s window and 40<HR<180,drop window's HRV features (leave NaN) if peak count implausible or HR out of physiological range,NaN imputed by training-fold median inside the Pipeline
+F02,chest ECG,HRV-time,SDNN,standard deviation of RR intervals,ms,same R-peak settings as F01,RR series length >=20; RR within 300-2000 ms,exclude non-physiological RR (<300 or >2000 ms) before computing; if <20 remain leave NaN,training-fold median impute
+F03,chest ECG,HRV-time,RMSSD,root mean square of successive RR differences,ms,same R-peak settings as F01,>=19 successive RR differences available,same physiological RR bounds as F02,training-fold median impute
+F04,chest ECG,HRV-time,pNN50,percent of successive RR differences > 50 ms,%,same R-peak settings as F01,>=19 successive differences,same RR bounds,training-fold median impute
+F05,chest EDA,statistical,eda_mean,mean of chest EDA over the window,uS,none (raw uS after WESAD conversion),window not flat (std>1e-6),flag+leave NaN if flat/railed segment,training-fold median impute
+F06,chest EDA,statistical,eda_std,standard deviation of chest EDA,uS,none,same as F05,same,training-fold median impute
+F07,chest EDA,statistical,eda_slope,least-squares linear slope of EDA vs time,uS/s,none,same as F05,same,training-fold median impute
+F08,chest EDA,phasic,eda_num_scr,count of phasic peaks after 0.05-1 Hz band-pass (fixed),count,"band-pass 0.05-1 Hz, min peak prominence fixed a priori",window not flat,leave NaN if filter fails on flat segment,training-fold median impute
+F09,chest TEMP,statistical,temp_mean,mean chest temperature over the window,degC,none,20<temp_mean<45 (range sanity),flag window if out of range (sensor-detach guard for S2),training-fold median impute
+F10,chest TEMP,statistical,temp_slope,least-squares slope of temperature vs time,degC/s,none,same range sanity,same,training-fold median impute
+F11,chest RESP,respiration,resp_rate,dominant respiration frequency x60 (band-passed),breaths/min,"band-pass 0.1-0.35 Hz, 3rd-order Butterworth (fixed)",4<resp_rate<45,leave NaN if band-pass yields no clear peak,training-fold median impute
+F12,chest RESP,statistical,resp_std,standard deviation of band-passed respiration signal,a.u.,band-pass 0.1-0.35 Hz (fixed),window not flat,flag saturated/flat segment,training-fold median impute
+F13,chest ACC,motion(optional),acc_mag_mean,mean of sqrt(x^2+y^2+z^2) magnitude,g,none,finite values only,none (motion is expected),training-fold median impute
+F14,chest ACC,motion(optional),acc_mag_std,standard deviation of ACC magnitude,g,none,finite values only,none,training-fold median impute

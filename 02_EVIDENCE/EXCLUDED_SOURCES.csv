@@ -1,0 +1,3 @@
+source_id,title,year,doi,exclusion_reason,evidence_level,notes
+SRC020,Multimodal and Multidomain Feature Fusion for Emotion Classification Based on Electrocardiogram and Galvanic Skin Response Signals,2024,10.3390/sci6010010,"Scope exclusion: emotion classification, not stress. Stress must not be conflated with emotion (constitution).",C,"Off-scope for binary wearable stress KNN thesis; retained for transparency, not cited."
+SRC024,Human emotion recognition using Machine learning techniques based on the physiological signal,2025,10.1016/j.bspc.2024.107039,"Scope exclusion: emotion recognition, not stress classification. Stress must not be conflated with emotion (constitution).",C,"Off-scope for binary wearable stress KNN thesis; retained for transparency, not cited."

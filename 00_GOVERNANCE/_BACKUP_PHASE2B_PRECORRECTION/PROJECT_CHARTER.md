@@ -1,0 +1,47 @@
+# Project Charter
+
+**Updated:** 2026-07-25 (**Phase 2 — in progress, BLOCKED at Gate B1**) — records only currently confirmed facts. Items marked *(provisional)* are preferences not yet formally confirmed and must not be treated as fixed requirements. **Phase 2 status:** Gate A certification corrections applied; Gate B1 (obtain official WESAD archive) is BLOCKED because the execution environment cannot reach any official dataset host and no local copy exists (see risk R23 and `03_RESEARCH_DESIGN/WESAD_ARCHIVE_AUDIT.md`). No archive contents were fabricated; Gates B2–C were not completed.
+
+## Confirmed facts
+- **Institution:** American International University-Bangladesh (AIUB).
+- **Degree:** B.Sc. in Computer Science and Engineering.
+- **Approved thesis title:** "Stress Detection using K-Nearest Neighbors".
+- **Primary algorithm:** K-Nearest Neighbors (KNN).
+- **Environment:** Python, Google Colab; pandas, NumPy, scikit-learn, matplotlib (other libraries only if justified in the experiment specification).
+- **Governing document structure:** the AIUB thesis-report template (`Thesis Report Template for Spring 2025-26.docx`), **content-read this session**. It governs: front matter (Declaration [verbatim], Approval, Acknowledgement, Table of Content, List of Figures, List of Tables, List of Abbreviations), **Abstract (300–500 words)**, **Keywords (maximum 10, lower case, comma-separated)**, and a **six-chapter body**: Ch.1 Introduction, Ch.2 Literature Review, Ch.3 Proposed Model, Ch.4 Implementation and Testing, **Ch.5 Standards, Constraints and Milestones**, Ch.6 Conclusion; followed by **References** and **Appendix**. The template's References section says "APA or any other recognized standard"; the IEEE numbered style adopted here qualifies as such. **No 25-page (or any page-count) rule is present in the template.** The IEEE manuscript template (`IEEE-Template.doc`), also content-read, is an IEEE **journal** template (two-column layout, Index Terms, submission instructions) used **only** for citation/reference-style guidance — its two-column journal layout must **not** be applied to the AIUB thesis.
+- **Citation style:** IEEE numbered.
+- **No original human-data collection**; **no ethics-approved new participant study** — public/secondary datasets only.
+- **Deadline:** severe / emergency short submission window. **Provisional working dates** (derived from the student's relative-date intake; explicit supervisor confirmation pending — *see risk R01*): proposal/progress target **2026-07-26**, final thesis target **2026-07-28**, defense target **2026-08-01**.
+- **Reproducibility** is a first-order requirement (seeds, package versions, leakage-safe pipeline).
+- **Execution model:** Claude acts as execution agent; **external supervisor certification is required after every phase.**
+
+## Provisional (not yet confirmed)
+- **Classification target:** binary stress vs non-stress *(provisional preference)*.
+- **Baseline comparison models:** only lightweight, protocol-justified baselines *(provisional; set to be fixed in Phase 3)*.
+- **Dataset:** **Selected in Phase 1 (pending certification): primary = WESAD; fallback = DriveDB (Stress Recognition in Automobile Drivers).** Weighted scores 2026-07-25: WESAD 93/100, DriveDB 80/100, SWELL-KW 74 (not selected). **Phase 2 downgrade (Gate A):** WESAD hard-gate = **CONDITIONAL PASS** and DriveDB = **CONDITIONAL FALLBACK** — the archives/labels have not been inspected from actual files (WESAD archive is currently unreachable in-environment; see R23). See `03_RESEARCH_DESIGN/DATASET_CANDIDATE_MATRIX.csv`.
+- **Deployment / real-time requirement:** Phase 1 decision — **no deployment is part of the scientific core**; a minimal demo is optional only after the thesis is complete. Requirement still unconfirmed with supervisor (R12); override only if an explicit requirement is found.
+- **Page-length / formatting specifics:** No page-count rule appears in the supplied AIUB template. Any separate departmental or supervisor-imposed page requirement remains unverified.
+
+## Problem statement (draft framing only)
+Experimental classification of physiological/wearable-sensor data into stress vs non-stress states using KNN. Framed strictly as **experimental stress classification, not clinical diagnosis.** Stress is kept distinct from mental workload, anxiety, depression, emotion, and arousal.
+
+## Objectives (provisional)
+1. Assemble a verified, leakage-audited public dataset and reproducible KNN pipeline.
+2. Report accuracy **plus** precision, recall, F1, confusion matrix, and an imbalance-aware metric.
+3. Prefer subject-independent evaluation where the dataset supports it.
+4. Position KNN honestly against lightweight baselines without overclaiming novelty.
+
+## Scope boundaries
+- In scope: public-dataset KNN stress classification, reproducibility, AIUB-format thesis.
+- Out of scope: new data collection, clinical/diagnostic claims, heavy deep-learning architectures, multiclass emotion recognition.
+
+## Stakeholders / advisors
+- Student author (project owner).
+- External thesis supervisor (certifies each phase).
+- Claude (execution agent).
+
+## Key milestones
+- Phase 0 — Bootstrap & source hygiene — conditionally certified.
+- Phase 1 — Dataset feasibility & scope lock — conditionally certified (corrections applied in Phase 2 Gate A).
+- Phase 2 — WESAD data audit, protocol lock, proposal draft — **in progress, BLOCKED at Gate B1** (archive unreachable; awaiting user-provided archive). Gates B2–C not started.
+- Phase 3 onward — awaiting Gate B1 unblock + supervisor certification before proceeding.

@@ -1,0 +1,55 @@
+# Project File Inventory — Phase 0 (Corrective)
+
+**Updated:** 2026-07-25. No original source file was moved, renamed, or overwritten. This corrective session **content-read both templates** (previously logged as "not opened"). Directory structure (00–08) and stub files pre-existed. Fields below separate *discovery* from *actual inspection*.
+
+Legend — content_read = opened and its text read this project; metadata_inspected = only header/metadata seen; parsed_programmatically = opened via code (docx/csv parser, byte checks); full_text_or_partial = how much was read.
+
+## Source materials (originals — do not overwrite)
+
+| file | file_discovered | content_read | metadata_inspected | parsed_programmatically | readable | full_text_or_partial | purpose | integrity_notes |
+|------|-----------------|--------------|--------------------|-------------------------|----------|----------------------|---------|-----------------|
+| `01_SOURCE_MATERIALS/ORIGINAL_PAPERS/40.pdf` | yes | yes (first pass) | yes | not this session | yes | Full text (4 pp) | Tatiur Rahman et al. 2015, EEG+KNN mental-stress; **SRC041**, anchor | Not in Consensus export; official DOI/venue not located; unchanged (902,168 bytes) |
+| `01_SOURCE_MATERIALS/ORIGINAL_PAPERS/Zainudin_2021_...012019.pdf` | yes | yes | yes | not this session | yes | Full text (9 pp) | Zainudin et al. 2021, comparative ML incl. KNN; **SRC008**, anchor | Matches Consensus row; unchanged (522,351 bytes) |
+| `.../CONSENSUS_EXPORTS/Consensus_Search_Stress_KNN_Wearable.csv` | yes | yes | yes | yes (csv, 40 rows) | yes | Full (metadata + abstracts) | Master candidate list; defines SRC001–SRC040 | 40 distinct titles/DOIs; discovery only, not citable authority |
+| `.../CONSENSUS_EXPORTS/Paper_overview_Thesis_Consensus.txt` | yes | yes | yes | yes (regex) | yes | Full (18 items = 17 unique + 1 dup) | Richest abstracts | Items 6 & 7 byte-identical → SRC023 duplicate (MC01) |
+| `.../CONSENSUS_EXPORTS/References_Thesis_consensus.txt` | yes | yes | yes | yes (regex) | yes | Full (17 metadata entries) | Metadata cross-check | Type mislabels (MC02/MC03/MC04); "Attachment: PDF" flags do NOT prove local files |
+| `.../TEMPLATES/Thesis Report Template for Spring 2025-26.docx` | yes | **yes (content-read this session)** | yes | yes (python-docx, 146 paras) | yes | Full | **AIUB governing thesis structure** | Front matter + 6 chapters + References + Appendix; abstract 300–500 words; keywords ≤10; do not overwrite |
+| `.../TEMPLATES/IEEE-Template.doc` | yes | **yes (content-read this session)** | yes | yes (soffice/text extract) | yes | Full | IEEE **journal manuscript** template — citation/reference-style guidance only | Two-column + submission instructions; NOT the thesis layout; do not overwrite |
+| `01_SOURCE_MATERIALS/DATASET_DOCUMENTATION/` | yes | n/a (empty dir) | n/a | n/a | n/a | n/a | Reserved for dataset docs (Phase 1) | Empty |
+
+## Governance & evidence files (populated / corrected this phase)
+- `00_GOVERNANCE/`: PROJECT_CHARTER, CURRENT_PHASE, NEXT_ACTION, DECISION_LOG, RISK_REGISTER — **content-read and updated**.
+- `02_EVIDENCE/`: SOURCE_REGISTRY.csv (41 sources, +5 audit columns), SOURCE_AUDIT.md (rebuilt), EXCLUDED_SOURCES.csv (SRC010 moved to pending), EVIDENCE_MATRIX.csv (malformed rows repaired, +3 columns), ANCHOR_SET.md — **content-read and corrected**. CITATION_LEDGER.csv — stub (Phase 6). Pre-correction copies in `02_EVIDENCE/_BACKUP_PHASE0_PRECORRECTION/`.
+- `03`–`08`: pre-existing empty/stub files — **left untouched** (out of Phase 0 scope). No Phase 1 artifact created.
+
+## Notes
+- Consensus exports are screening inputs; their metadata is not citable ground truth (see SOURCE_AUDIT.md).
+- A Consensus "Attachment: PDF" flag is recorded in the registry (`metadata_claims_attachment`) but is **not** evidence that a PDF is locally held or inspected — only SRC008 and SRC041 are.
+
+## Phase 1 additions (2026-07-25) — no original source file altered
+
+**Dataset documentation captured (official host pages, inspected & saved):**
+- `01_SOURCE_MATERIALS/DATASET_DOCUMENTATION/WESAD_official_documentation.md` — SRC042 (evidence level B).
+- `01_SOURCE_MATERIALS/DATASET_DOCUMENTATION/DRIVEDB_official_documentation.md` — SRC044 (B).
+- `01_SOURCE_MATERIALS/DATASET_DOCUMENTATION/SWELL_KW_official_documentation.md` — SRC043 (B).
+
+**Research-design artifacts created:**
+- `03_RESEARCH_DESIGN/DATASET_ACCESS_TEST.md`, `DATASET_CANDIDATE_MATRIX.csv`, `SCOPE_SPECIFICATION.md`, `PROPOSAL_BLUEPRINT.md`.
+
+**Evidence/governance updated (Task 0 + selection):** SOURCE_REGISTRY.csv (SRC003 reclassified; +SRC042–044 → 44 sources), EVIDENCE_MATRIX.csv (CLM007 replaced; CLM001/015/017/024 flagged), ANCHOR_SET.md (active anchors=10), PROJECT_CHARTER, DECISION_LOG, RISK_REGISTER, CURRENT_PHASE, NEXT_ACTION. Pre-edit copies in `02_EVIDENCE/_BACKUP_PHASE1_PRECORRECTION/` and `00_GOVERNANCE/_BACKUP_PHASE1_PRECORRECTION/`.
+
+**Integrity verified:** original PDFs (902,168 & 522,351 bytes), templates, and Consensus exports byte-unchanged; `05_RESULTS/` stubs untouched (no model trained, no result generated).
+
+## Phase 2 additions (2026-07-25) — Gate A corrections + Gate B1 block; no original source file altered
+
+**Created:**
+- `03_RESEARCH_DESIGN/WESAD_ARCHIVE_AUDIT.md` — Gate B1 record: official archive **BLOCKED** (network allowlist), no substitute, no fabricated contents.
+- Backup folders `00_GOVERNANCE/_BACKUP_PHASE2_PRECORRECTION/` and `03_RESEARCH_DESIGN/_BACKUP_PHASE2_PRECORRECTION/` (pre-edit copies of every file modified this phase).
+
+**Corrected (Gate A + governance):** `03_RESEARCH_DESIGN/DATASET_CANDIDATE_MATRIX.csv` (CONDITIONAL statuses + 8 auditable score columns), `SCOPE_SPECIFICATION.md` (RQ1 replaced; non-stress pooling marked provisional), `PROPOSAL_BLUEPRINT.md` (leakage sentence softened); `00_GOVERNANCE/` CURRENT_PHASE, PROJECT_CHARTER, DECISION_LOG, RISK_REGISTER (+R23), NEXT_ACTION; this FILE_INVENTORY.
+
+**Created later this session as CONTINGENT DRAFTS (per user request "specs now, then data") — data-independent design gates B6–B9, each headed NOT CERTIFIED / NOT FROZEN with all data-dependent values marked `[TBD]`/`[CONFIRM]`:** `03_RESEARCH_DESIGN/PREPROCESSING_SPECIFICATION.md` (B6), `EXPERIMENT_PROTOCOL.md` (B7), `METRICS_AND_STATISTICS_PLAN.md` (B8), `LEAKAGE_THREAT_MODEL.md` (B9). These fabricate no data and are not settled methodology; they are frozen only after Gate B1 unblocks and B2–B5 pass.
+
+**Still NOT created (correctly withheld — depend on the real archive or a settled methodology):** WESAD_DATA_DICTIONARY.md, WESAD_SUBJECT_AUDIT.csv, WESAD_LABEL_AUDIT.csv, FEATURE_FEASIBILITY_AUDIT.md, FEATURE_SPECIFICATION.csv, WINDOWING_SPECIFICATION.md (B2–B5), and `06_THESIS/PROPOSAL_DRAFT.md` / `PROPOSAL_CLAIM_LEDGER.csv` (Gate C) — not permissible while Gate B1 is BLOCKED.
+
+**No new evidence added:** SOURCE_REGISTRY.csv and EVIDENCE_MATRIX.csv were **not** modified this phase — no archive was obtained, so no new verified dataset facts exist to record. No archive was downloaded; originals remain byte-unchanged.

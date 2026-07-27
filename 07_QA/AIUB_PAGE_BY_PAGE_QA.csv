@@ -1,0 +1,48 @@
+page_number,section,objects_checked,issues_found,correction_applied,final_status
+1,American International University-Bangladesh (AIUB) / Faculty of Scien,body text; header/footer; page no.,Short page (end-of-section remainder before chapter page break); not an inserted blank page,None (chapters start on a new page by design),PASS
+2,Declaration / (All candidates to reproduce this section in their thesi,body text; header/footer; page no.,None,None,PASS
+3,"Approval / The thesis titled ""Stress Detection using K-Nearest Neighbo",body text; header/footer; page no.,Short page (end-of-section remainder before chapter page break); not an inserted blank page,None (chapters start on a new page by design),PASS
+4,Acknowledgement / We would like to express our sincere gratitude to ou,body text; header/footer; page no.,Short page (end-of-section remainder before chapter page break); not an inserted blank page,None (chapters start on a new page by design),PASS
+5,Table of Contents / DECLARATION.......................................,"table(s), body text; header/footer; page no.",None,None,PASS
+6,3.10 FOLD-DEPENDENT MACHINE-LEARNING PREPROCESSING....................,body text; header/footer; page no.,None,None,PASS
+7,APPENDIX..............................................................,body text; header/footer; page no.,None,None,PASS
+8,"List of Figures / FIGURE 1. END-TO-END RESEARCH WORKFLOW, FROM WESAD I",body text; header/footer; page no.,None,None,PASS
+9,List of Tables / TABLE 1. VERIFIED WESAD DATASET SUMMARY..............,"table(s), body text; header/footer; page no.",None,None,PASS
+10,List of Abbreviations / Abbreviation Meaning,body text; header/footer; page no.,None,None,PASS
+11,Abstract / Wearable physiological signals provide measurable data that,body text; header/footer; page no.,None,None,PASS
+12,"Keywords / stress detection, k-nearest neighbors, wesad, wearable sens",body text; header/footer; page no.,Short page (end-of-section remainder before chapter page break); not an inserted blank page,None (chapters start on a new page by design),PASS
+13,Chapter 1 / Introduction,body text; header/footer; page no.,None,None,PASS
+14,1.2 Problem Statement / A reported stress classifier's performance doe,body text; header/footer; page no.,None,None,PASS
+15,"data leakage, and to characterise its behaviour honestly against light",body text; header/footer; page no.,None,None,PASS
+16,amusement into a single non-stress class is a researcher-defined aggre,body text; header/footer; page no.,None,None,PASS
+17,1.12 Organization of the Thesis / The remainder of the thesis follows ,body text; header/footer; page no.,None,None,PASS
+18,Chapter 2 / Literature Review — Preliminary,body text; header/footer; page no.,None,None,PASS
+19,"sample condition integers but no binary grouping, so any binary target",body text; header/footer; page no.,None,None,PASS
+20,2.10 Chapter Summary / This chapter has laid out the structure of the ,body text; header/footer; page no.,Short page (end-of-section remainder before chapter page break); not an inserted blank page,None (chapters start on a new page by design),PASS
+21,Chapter 3 / Proposed Model,body text; header/footer; page no.,None,None,PASS
+22,"Figure 1. End-to-end research workflow, from WESAD ingestion through l","1 figure(s), table(s), body text; header/footer; page no.",None,None,PASS
+23,"Property Value / Chest channels present ECG, EDA, EMG, RESP, TEMP, 3-a","table(s), body text; header/footer; page no.",None,None,PASS
+24,3.6 Definitive Window-Generation Policy / The unit of analysis is a 60,"1 figure(s), table(s), body text; header/footer; page no.",None,None,PASS
+25,Table 3. Definitive per-subject window counts (contiguous-run index) /,"table(s), body text; header/footer; page no.",None,None,PASS
+26,Feature(s) Signal In model? Quality-control status / acc_mag_std never,"1 figure(s), body text; header/footer; page no.",None,None,PASS
+27,integration) with R-peaks located by peak detection; RR intervals are ,"1 figure(s), body text; header/footer; page no.",None,None,PASS
+28,3.11 K-Nearest Neighbors / KNN is the primary and central model. A win,"table(s), body text; header/footer; page no.",None,None,PASS
+29,"subjects and applies StratifiedGroupKFold(n_splits=3, shuffle=True, ra","1 figure(s), table(s), body text; header/footer; page no.",None,None,PASS
+30,Element Setting / held-out subject,"table(s), body text; header/footer; page no.",None,None,PASS
+31,3.17 Statistical Reporting / Across the 15 per-subject values for each,"table(s), body text; header/footer; page no.",None,None,PASS
+32,ID Threat Prevention Status / check matrix),body text; header/footer; page no.,None,None,PASS
+33,Chapter 4 / Implementation and Testing,"table(s), body text; header/footer; page no.",None,None,PASS
+34,4.5 Feature-Extraction Implementation / The feature-extraction compone,"table(s), body text; header/footer; page no.",None,None,PASS
+35,"4.10 Result-Artifact Plan / On execution, the pipeline will persist th","table(s), body text; header/footer; page no.",None,None,PASS
+36,4.13 Chapter Summary / This chapter has set out the implementation-and,body text; header/footer; page no.,Short page (end-of-section remainder before chapter page break); not an inserted blank page,None (chapters start on a new page by design),PASS
+37,"Chapter 5 / Standards, Constraints and Milestones",body text; header/footer; page no.,None,None,PASS
+38,"anxiety, depression, emotion, mental workload, and arousal. Questionna","table(s), body text; header/footer; page no.",None,None,PASS
+39,ID Risk Current status / mitigation / R09 / R11 Accuracy over-reliance,"table(s), body text; header/footer; page no.",None,None,PASS
+40,Figure 6. The design-and-evidence foundation is frozen; feature-QC and,"1 figure(s), body text; header/footer; page no.",None,None,PASS
+41,Chapter 6 / Conclusion,body text; header/footer; page no.,None,None,PASS
+42,6.5 Current Limitations / The current limitations are those inherent t,body text; header/footer; page no.,None,None,PASS
+43,References / Provisional IEEE reference list for this supervisor-revie,body text; header/footer; page no.,None,None,PASS
+44,Appendix / Appendix A — Verified WESAD Dataset Summary,"table(s), body text; header/footer; page no.",None,None,PASS
+45,Subject Stress windows Non-stress windows Total / S6 10 25 35,"table(s), body text; header/footer; page no.",None,None,PASS
+46,Element Setting / grid-search refit),"table(s), body text; header/footer; page no.",None,None,PASS
+47,# Decision Recommended / 9 No separate page-count requirement Confirm,"table(s), body text; header/footer; page no.",None,None,PASS
